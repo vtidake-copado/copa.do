@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "applicationsYou’reSupporting",
+  "contentBody" : {
+    "activeViewId" : "custom_applicationsyouresupporting",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-applicationsyouresupporting",
+    "urlPrefix" : "applicationsyouresupporting"
+  },
+  "urlName" : "applicationsyou-resupporting"
+}
